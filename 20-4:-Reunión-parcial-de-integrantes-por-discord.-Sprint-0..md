@@ -1,1 +1,0 @@
-Se modifico el documento IEEE830
