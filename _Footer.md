@@ -1,2 +1,1 @@
-21-04 - Se realizaron modificaciones en las tareas y orden en la cual se realizarían las mismas. 
-        Se realizaron ajustes en la documentación IEEE830 para que sea más organizado y que figuren todas en las hojas del indice correctamente
+proyecto APP Mascotillas
