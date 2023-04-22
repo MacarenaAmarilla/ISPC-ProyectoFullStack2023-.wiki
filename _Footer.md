@@ -1,1 +1,2 @@
-21-04 se realiza modificaciones en las tareas y orden en la cual se realizarian las mismas. se realizan ajustes en la documentacion ieee830 para que sea mas comprensible y que figuren todas en las hojas del indice correctamente
+21-04 - Se realizaron modificaciones en las tareas y orden en la cual se realizarían las mismas. 
+        Se realizaron ajustes en la documentación IEEE830 para que sea más organizado y que figuren todas en las hojas del indice correctamente
