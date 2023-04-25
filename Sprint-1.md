@@ -1,1 +1,1 @@
-24/04 
+24/04 : Reunión de integrantes por discord. Se debate y se reparten tareas.
