@@ -5,5 +5,5 @@
 
 20/04: Se modifico el documento IEEE830.
 
-21-04 se realiza modificaciones en las tareas y orden en la cual se realizarian las mismas. 
+21/04 se realiza modificaciones en las tareas y orden en la cual se realizarian las mismas. 
 se realizan ajustes en la documentacion ieee830 para que sea mas comprensible en la lectura y que figuren todas en las hojas del indice correctamente
