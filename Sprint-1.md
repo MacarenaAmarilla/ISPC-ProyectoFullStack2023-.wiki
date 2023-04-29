@@ -7,5 +7,3 @@
   
             Cada integrante crea su rama personal en el repositorio.  
 
-
-
