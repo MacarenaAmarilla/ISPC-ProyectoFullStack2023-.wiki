@@ -9,8 +9,3 @@
 
 
 
-
-```  
- ***29/04*** : Reunión de integrantes por discord.        
-
-        Se debate estructura y maquetación del e-commerce.
