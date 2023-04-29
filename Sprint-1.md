@@ -1,7 +1,7 @@
 # Dayli:
 
 ```  
- 24/04 : Reunión de integrantes por discord.        
+ ***24/04*** : Reunión de integrantes por discord.        
 
             Se debate y se reparten tareas.  
   
@@ -10,6 +10,6 @@
 # Dayli:
 
 ```  
- 29/04 : Reunión de integrantes por discord.        
+ ***29/04*** : Reunión de integrantes por discord.        
 
-            Se debate estructura y maquetación del e-commerce.
+            Se debate estructura y maquetación del e-commerce
