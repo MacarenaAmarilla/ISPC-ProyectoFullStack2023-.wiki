@@ -8,7 +8,7 @@
             Cada integrante crea su rama personal en el repositorio.  
 
 
-# Dayli:
+
 
 ```  
  ***29/04*** : Reunión de integrantes por discord.        
