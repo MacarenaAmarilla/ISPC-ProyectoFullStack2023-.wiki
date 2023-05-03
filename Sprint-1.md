@@ -15,5 +15,8 @@
 
 **03/05** : Nos dividimos en dos grupos, uno que se encargará de la parte del Back y otro grupo que se encargaría del front.
             Comenzamos con el maquetado de la tienda e-commerce y creamos las imagenes que se vizualizarán.
+            El grupo back se encarga de realizar los diagramas.
+
+
 
 
